@@ -1,0 +1,8 @@
+!*/
+libwb
+!**/*.*
+*.out
+*.o
+!**/Makefile
+*/lab?
+.DS_*
